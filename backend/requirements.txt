@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+pillow
+pymupdf
+pdf2image
+pytesseract
+opencv-python-headless
+sentence-transformers
+qdrant-client
+numpy
+scikit-learn
+requests
+python-dotenv
+rank-bm25
